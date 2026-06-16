@@ -1,0 +1,28 @@
+{
+  "version": "6.2.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "50k",
+      "points": [
+        [
+          49.12280701754389,
+          59.64912280701764
+        ],
+        [
+          900.0,
+          1536.017147591772
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "50k6.jpg",
+  "imageData": null,
+  "imageHeight": 1600,
+  "imageWidth": 900
+}

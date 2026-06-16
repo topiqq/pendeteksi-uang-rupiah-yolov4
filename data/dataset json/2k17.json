@@ -1,0 +1,28 @@
+{
+  "version": "6.2.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "2k",
+      "points": [
+        [
+          8.771929824561425,
+          114.03508771929833
+        ],
+        [
+          885.9649122807017,
+          1352.6315789473686
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "2k17.jpg",
+  "imageData": null,
+  "imageHeight": 1600,
+  "imageWidth": 900
+}

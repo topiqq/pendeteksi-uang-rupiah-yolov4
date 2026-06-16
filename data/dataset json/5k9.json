@@ -1,0 +1,28 @@
+{
+  "version": "6.2.0",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "5k",
+      "points": [
+        [
+          93.36734693877551,
+          9.183673469387752
+        ],
+        [
+          1377.0408163265306,
+          891.8367346938776
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "5k9.jpg",
+  "imageData": null,
+  "imageHeight": 900,
+  "imageWidth": 1600
+}
